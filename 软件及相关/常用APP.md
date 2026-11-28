@@ -1,4 +1,4 @@
 # 华为应用市场
-[Obsidian](https://url.cloud.huawei.com/BgzF7sJBde)
+[Obsidian](https://url.cloud.huawei.com/BgzF7sJBde)（第三方）
 
 [bige-editor](https://url.cloud.huawei.com/D5fASNoHpS)
