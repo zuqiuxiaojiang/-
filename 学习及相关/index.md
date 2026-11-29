@@ -5,8 +5,6 @@
 <!-- 引入外部CSS文件 -->
 <link rel="stylesheet" href="styles.css">
 
-## 学习及相关:
-
 [Git同步设置](Git同步设置)
 
 [简易的命令行入门教程](简易的命令行入门教程)
