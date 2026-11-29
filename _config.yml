@@ -1,4 +1,1 @@
-#remote_theme: clearpathrobotics/jekyll-rtd-theme
-remote_theme: JV-conseil/jekyll-theme-read-the-docs
-#remote_theme: carlosperate/jekyll-theme-rtd
-#remote_theme: szkang1990/jekyll-rtd-theme
+remote_theme: clearpathrobotics/jekyll-rtd-theme
