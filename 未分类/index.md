@@ -6,6 +6,4 @@
 <link rel="stylesheet" href="styles.css">
 
 
-[ZeroTermux编辑菜单](ZeroTermux编辑菜单.md)
-
 [计时](计时.md)
