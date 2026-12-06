@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="styles.css">
 
 
-[Git同步设置](Git同步设置.md)
+[Git及相关](Git及相关.md)
 
 [简易的命令行入门教程](简易的命令行入门教程.md)
 
